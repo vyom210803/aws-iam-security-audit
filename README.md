@@ -21,7 +21,7 @@ implementing least-privilege access.
 - AWS Free Plan
 - AWS IAM
 - AWS Management Console
-- IAM Policy Simulator (if available)
+- IAM Policy Simulator
 - JSON
 
 ## Implementation
